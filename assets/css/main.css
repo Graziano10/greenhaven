@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-cream-100 text-forest-900 font-sans;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  /* Pill button style from design */
+  .btn-pill {
+    @apply inline-flex items-center justify-center gap-2 rounded-full font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-forest-500 focus-visible:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply btn-pill bg-forest-900 text-white hover:bg-forest-800 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply btn-pill bg-white text-forest-900 border border-forest-900/10 hover:bg-cream-100 active:scale-95;
+  }
+
+  .btn-outline {
+    @apply btn-pill border border-forest-900 text-forest-900 hover:bg-forest-900 hover:text-white active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply btn-pill text-forest-900 hover:bg-forest-900/8 active:scale-95;
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-white rounded-3xl shadow-card overflow-hidden transition-shadow duration-300 hover:shadow-card-hover;
+  }
+
+  /* Product card */
+  .product-card {
+    @apply card cursor-pointer;
+  }
+
+  /* Section container */
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Category pill */
+  .category-pill {
+    @apply inline-flex items-center px-5 py-2 rounded-full text-sm font-medium cursor-pointer transition-all duration-200 select-none;
+  }
+
+  .category-pill-active {
+    @apply category-pill bg-forest-900 text-white;
+  }
+
+  .category-pill-inactive {
+    @apply category-pill bg-white text-forest-900 border border-forest-200 hover:border-forest-400;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Gradient overlay for image cards */
+  .gradient-overlay::after {
+    content: '';
+    @apply absolute inset-0 bg-gradient-card;
+  }
+}
