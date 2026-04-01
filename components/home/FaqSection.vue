@@ -24,8 +24,8 @@ const faqs: FaqItem[] = [
     id: 'pickup',
     question: 'Ordering for Pick up?',
     answer:
-      'Select "Store Pickup" at checkout and choose your preferred date and time window. Orders are typically ready within 2 hours. You'll receive a confirmation email with pickup instructions.',
-  },
+      `Select "Store Pickup" at checkout and choose your preferred date and time window. Orders are typically ready within 2 hours. You'll receive a confirmation email with pickup instructions.`,
+  }
 ]
 </script>
 
