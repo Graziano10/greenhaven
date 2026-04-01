@@ -13,38 +13,33 @@ useSeoMeta({
     <!-- 1. Full-bleed dark hero -->
     <HeroSection />
 
-    <!-- 2. Off-white: storytelling + category grid + new arrivals -->
+    <!-- 2. Trust + storytelling + catalog -->
+    <TrustLogosSection />
+
     <div class="bg-cream-100">
       <StorytellingSection />
       <CategorySection />
       <NewPlantsSection />
     </div>
 
-    <!-- 3. Stats bar — dark -->
+    <!-- 3. Credibility + collections -->
     <StatsSection />
-
-    <!-- 4. Indoor collection (white bg) -->
     <IndoorCollectionSection />
-
-    <!-- 5. Why us — bento grid -->
     <WhyUsSection />
 
-    <!-- 6. Bestsellers — dark bg -->
-    <BestSellersSection />
+    <!-- 4. Commercial section -->
+    <ServicesSection />
 
-    <!-- 7. Testimonials — white -->
+    <!-- 5. Conversion + trust -->
+    <BestSellersSection />
     <TestimonialsSection />
 
-    <!-- 8. Quality / video + FAQ -->
     <div class="bg-cream-100">
       <QualitySection />
       <FaqSection />
     </div>
 
-    <!-- 9. Plant tips / blog teaser -->
     <PlantTipsSection />
-
-    <!-- 10. Newsletter CTA -->
     <NewsletterSection />
   </div>
 </template>
